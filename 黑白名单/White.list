@@ -44,3 +44,6 @@ DOMAIN-SUFFIX,nxonearth.com
 
 # > Tailscale
 IP-CIDR,100.64.0.0/10,no-resolve
+
+# > taobao
+DOMAIN,mclick.simba.taobao.com
